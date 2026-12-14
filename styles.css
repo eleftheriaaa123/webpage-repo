@@ -1,15 +1,15 @@
 /* General styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333333;
-    margin: 0;
-    padding: 0;
+    background-color: #122D4A;
+    color: #5282BA;
+    margin: 5;
+    padding: 5;
 }
 
 /* Header */
 header {
-    background-color: #ffffff;
+    background-color: #93B2D9;
     padding: 25px;
 }
 
@@ -21,13 +21,15 @@ header {
 }
 
 #profile-photo {
-    width: 140px;
-    height: 140px;
+    width: 120px;
+    height: 120px;
     border-radius: 50%;
     border: 3px solid #2c3e50;
 }
 
 #myAddress {
+	font-style: Arial, sans-serif;
+	line-height: 2px
 
 }
 
