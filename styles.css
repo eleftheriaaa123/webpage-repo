@@ -46,12 +46,11 @@ header {
 }
 
 .main-navigation a {
-    color:#00C2BF;
+    color:#6E2440;
     text-decoration:underline;
     margin:10px;
     font-weight: normal;
 
-}
 
 .main-navigation a:hover {
     color:#0064C2;
@@ -63,6 +62,7 @@ header {
 /* Main content */
 main {
      width: 80%;
+     max-width: 1000px;
      margin: 30px auto;
 
 }
