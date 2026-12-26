@@ -28,7 +28,7 @@ header {
 }
 
 #myAddress {
-        font-style: Arial, sans-serif;
+        font-family: Arial, sans-serif;
         line-height: 1.5;
 
 }
@@ -51,7 +51,7 @@ header {
     margin:10px;
     font-weight: normal;
 
-
+}
 .main-navigation a:hover {
     color:#0064C2;
     text-decoration:underline;
